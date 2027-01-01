@@ -1,0 +1,18 @@
+# Dependencies and build output
+node_modules
+dist
+coverage
+.vite
+
+# Logs and local files
+*.log
+.DS_Store
+
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Local working screenshots (curated copies live in docs/screenshots)
+/*.png
